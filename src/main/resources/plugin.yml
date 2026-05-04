@@ -1,0 +1,5 @@
+name: HungerRegion
+version: '${version}'
+
+main: com.moondust.hungerRegion.HungerRegion
+api-version: '1.21'
